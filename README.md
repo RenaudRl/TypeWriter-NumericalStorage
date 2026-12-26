@@ -4,7 +4,7 @@
 ![Target](https://img.shields.io/badge/Target-Paper-blue)
 ![Typewriter](https://img.shields.io/badge/Typewriter-0.9.0--beta--177-purple)
 
-Named numeric balances per player for **Typewriter**: levels, capacity, interest, a deposit/withdraw menu and PlaceholderAPI placeholders. Requires Typewriter `0.9.0-beta-177` on **Paper**, Java 21.
+Named numeric balances per player for **Typewriter**: levels, capacity, interest, a deposit/withdraw menu and PlaceholderAPI placeholders. Requires Typewriter `0.9.0-beta-178` on **Paper**, Java 21.
 
 ## Features
 
@@ -53,7 +53,7 @@ PlaceholderAPI, with `<id>` the definition id:
 
 ## Requirements
 
-- Typewriter engine `0.9.0-beta-177`, Paper.
+- Typewriter engine `0.9.0-beta-178`, Paper.
 - Typewriter extension **GuiAndDialogs** (menu).
 - PlaceholderAPI (`INTERNAL` transactions and placeholders).
 - Optional: a Vault-compatible economy (`VAULT` transactions), MMOProfiles (per-profile storage; without it, storage is per player).
